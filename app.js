@@ -130,6 +130,19 @@ const PROJECTS = [
       es: 'Arquitectura de videojuego narrativo 2D inspirado en el Paisaje Cultural Cafetero (UNESCO ID 1121). Estructura modular en Godot 4.x con sistemas GDScript desacoplados y base de conocimiento territorial en JSON.'
     },
     stack: ['Godot 4.x', 'GDScript', 'JSON Data', 'Game Design', 'Heritage']
+  },
+  {
+    id: 'road-to-guainia',
+    category: 'territory',
+    stage: { en: 'PLAYABLE WEB GAME', es: 'JUEGO WEB', cls: 'stage-active' },
+    index: 'BUILD_07',
+    name: 'Road to Guainía: Aventura Amazónica',
+    url: 'https://github.com/jmtechquindio/roadtoguaina',
+    desc: {
+      en: '10-level river adventure and skill web game set in Colombia’s Guainía jungle, navigating rocks, whirlpools, and wildlife. Features a custom TypeScript physics & rendering engine, dynamic audio manager, lore & level-select modals, and mobile touch controls.',
+      es: 'Juego web de aventura y habilidad fluvial de 10 niveles en la selva del Guainía (Colombia), sorteando rocas, remolinos y fieras. Incluye motor propio de físicas y renderizado en TypeScript, audio dinámico, modales de historia/niveles y controles táctiles.'
+    },
+    stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind v4', 'Custom Engine', 'Audio API']
   }
 ];
 
@@ -251,7 +264,7 @@ const I18N = {
     'projects.eyebrow': '01 / SELECTED BUILDS & REPOSITORIES',
     'projects.title': 'Applied AI, Full-Stack & Automation Systems',
     'projects.desc': 'Curated repositories built under GitHub (@jmtechquindio), spanning autonomous local AI agents, multimodal web generation, multi-tenant SaaS access control, legal-tech RAG, and territorial platforms.',
-    'projects.filterAll': 'All Builds (6)',
+    'projects.filterAll': 'All Builds (7)',
     'projects.filterAi': 'AI & Agents',
     'projects.filterFull': 'Full-Stack & SaaS',
     'projects.filterTerr': 'Science & Territory',
@@ -303,7 +316,7 @@ const I18N = {
     'projects.eyebrow': '01 / PROYECTOS Y REPOSITORIOS SELECCIONADOS',
     'projects.title': 'Sistemas de IA Aplicada, Full-Stack y Automatización',
     'projects.desc': 'Repositorios seleccionados en GitHub (@jmtechquindio): agentes autónomos locales, generación web multimodal, SaaS multievento de control de acceso, RAG jurídico y plataformas territoriales.',
-    'projects.filterAll': 'Todos (6)',
+    'projects.filterAll': 'Todos (7)',
     'projects.filterAi': 'IA y Agentes',
     'projects.filterFull': 'Full-Stack y SaaS',
     'projects.filterTerr': 'Ciencia y Territorio',
