@@ -13,9 +13,6 @@ Software Developer — Agentic AI & Full-Stack Automation
 > location
 Houston, Texas, United States
 
-> education
-BBA in Management · UT Arlington (2007–2011)
-
 > core_stack
 [ "Python", "TypeScript", "React 19", "FastAPI",
   "Supabase", "PostgreSQL", "Ollama", "Playwright" ]`,
@@ -269,9 +266,8 @@ const I18N = {
     'exp.eyebrow': '03 / ENGINEERING APPROACH',
     'exp.title': 'How I Design & Ship Reliable Software Systems',
     'exp.desc': 'Practical, modular engineering across local-first AI agents, full-stack SaaS apps, automated testing pipelines, and zero-dependency web architectures.',
-    'cred.eyebrow': '04 / EDUCATION & CREDENTIALS',
-    'cred.title': 'Verified Learning & Academic Foundation',
-    'cred.utaDesc': 'Focused on management, human resources, organizational behavior, and business communication. Developed core foundations in talent acquisition, leadership development, and relationship management.',
+    'cred.eyebrow': '04 / CREDENTIALS & CERTIFICATIONS',
+    'cred.title': 'Verified AI & Technical Credentials',
     'cred.cognitusDesc': '8 of 9 modules verified (Modules 1–9) plus final project delivered (Module 10). Focused on AI agents, orchestration, memory, tool integration, and automation.',
     'cred.lociDesc': 'Participated in circulation sessions for the Convocatoria Departamental de Estímulos 2026 winning project: community landscape workshop (Salento) and stakeholder panel (Museo del Oro Quimbaya).',
     'cred.show': 'Show credential',
@@ -323,9 +319,8 @@ const I18N = {
     'exp.eyebrow': '03 / ENFOQUE DE INGENIERÍA',
     'exp.title': 'Cómo Diseño y Construyo Sistemas Confiables',
     'exp.desc': 'Ingeniería práctica y modular en agentes de IA locales, aplicaciones SaaS full-stack, pruebas automatizadas y arquitecturas web sin dependencias.',
-    'cred.eyebrow': '04 / EDUCACIÓN Y CREDENCIALES',
-    'cred.title': 'Formación Verificada y Base Académica',
-    'cred.utaDesc': 'Enfoque en administración, recursos humanos, comportamiento organizacional y comunicación empresarial. Base en adquisición de talento, liderazgo y gestión de relaciones.',
+    'cred.eyebrow': '04 / CREDENCIALES Y CERTIFICACIONES',
+    'cred.title': 'Credenciales Técnicas y de IA Verificadas',
     'cred.cognitusDesc': '8 de 9 módulos verificados (Módulos 1–9) más proyecto final entregado (Módulo 10). Enfoque en agentes de IA, orquestación, memoria, herramientas y automatización.',
     'cred.lociDesc': 'Participación en jornadas de circulación del proyecto ganador de la Convocatoria Departamental de Estímulos 2026: taller comunitario en Salento y conversatorio en el Museo del Oro Quimbaya.',
     'cred.show': 'Ver credencial',
