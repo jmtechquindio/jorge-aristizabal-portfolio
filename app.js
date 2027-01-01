@@ -34,6 +34,7 @@ BBA in Management · UT Arlington (2007–2011)
     "platzi_intro_ai": "12 hrs completed (Aug 2026)"
   },
   "github": "github.com/jmtechquindio",
+  "whatsapp": "+57 321 225 7107",
   "contact": "jaaristizabal111@gmail.com"
 }`,
 
