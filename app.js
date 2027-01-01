@@ -49,10 +49,7 @@ Houston, Texas, United States
 [OK]  Fundación Cognitus (Dec 2026)
       8/9 modules verified · M10 delivered
       curso.cognitus.org/certificados/
-      jorge-aristizabal.html
-
-[OK]  Loci Lab — Lo que el río recuerda
-      Armenia & Salento, Quindío (Dec 2026)`
+      jorge-aristizabal.html`
 };
 
 const PROJECTS = [
@@ -273,7 +270,6 @@ const I18N = {
     'cred.eyebrow': '04 / CREDENTIALS & CERTIFICATIONS',
     'cred.title': 'Verified AI & Technical Credentials',
     'cred.cognitusDesc': '8 of 9 modules verified (Modules 1–9) plus final project delivered (Module 10). Focused on AI agents, orchestration, memory, tool integration, and automation.',
-    'cred.lociDesc': 'Participated in circulation sessions for the Convocatoria Departamental de Estímulos 2026 winning project: community landscape workshop (Salento) and stakeholder panel (Museo del Oro Quimbaya).',
     'cred.show': 'Show credential',
     'skills.eyebrow': '05 / TECHNICAL STACK',
     'skills.title': 'Core Stack & Engineering Tools',
@@ -326,7 +322,6 @@ const I18N = {
     'cred.eyebrow': '04 / CREDENCIALES Y CERTIFICACIONES',
     'cred.title': 'Credenciales Técnicas y de IA Verificadas',
     'cred.cognitusDesc': '8 de 9 módulos verificados (Módulos 1–9) más proyecto final entregado (Módulo 10). Enfoque en agentes de IA, orquestación, memoria, herramientas y automatización.',
-    'cred.lociDesc': 'Participación en jornadas de circulación del proyecto ganador de la Convocatoria Departamental de Estímulos 2026: taller comunitario en Salento y conversatorio en el Museo del Oro Quimbaya.',
     'cred.show': 'Ver credencial',
     'skills.eyebrow': '05 / STACK TÉCNICO',
     'skills.title': 'Stack Principal y Herramientas de Ingeniería',
