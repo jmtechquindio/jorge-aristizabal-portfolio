@@ -1,6 +1,6 @@
 /* ==========================================================================
    Verified Portfolio Data & Interactive Controls (EN / ES)
-   All content comes strictly from Jorge Aristizabal's LinkedIn & certificates.
+   Built strictly from Jorge Aristizabal's GitHub repos & credentials.
    ========================================================================== */
 
 const TERMINAL_VIEWS = {
@@ -37,6 +37,9 @@ Houston, Texas, United States
 
   verify: `> ./verify_credentials.sh
 
+[OK]  GitHub Profile
+      github.com/jmtechquindio
+
 [OK]  LinkedIn Profile
       linkedin.com/in/jorgearistizabal
 
@@ -44,11 +47,12 @@ Houston, Texas, United States
       ID: 6f144894-72c4-4431-a384-cd4c8aed2f03
 
 [OK]  Fundación Cognitus (Dec 2026)
-      8/9 modules verified · Module 10 delivered
-      curso.cognitus.org/certificados/jorge-aristizabal.html
+      8/9 modules verified · M10 delivered
+      curso.cognitus.org/certificados/
+      jorge-aristizabal.html
 
-[OK]  Loci Lab — Lo que el río recuerda (Dec 2026)
-      Armenia & Salento, Quindío`
+[OK]  Loci Lab — Lo que el río recuerda
+      Armenia & Salento, Quindío (Dec 2026)`
 };
 
 const PROJECTS = [
@@ -232,6 +236,7 @@ const EXPERIENCE = [
 
 const I18N = {
   en: {
+    'a11y.skip': 'Skip to main content',
     'nav.projects': 'Projects',
     'nav.lab': 'Agentic Lab',
     'nav.exp': 'Architecture',
@@ -241,11 +246,10 @@ const I18N = {
     'hero.status': 'HOUSTON, TX · SOFTWARE DEVELOPMENT, AI AGENTS & AUTOMATION',
     'hero.lead': '4 years building software applications, autonomous local AI agents, multimodal web tools, and automated workflows using Python, TypeScript, React, FastAPI, Supabase, and PostgreSQL.',
     'hero.ctaPrimary': 'View Featured Builds',
-    'hero.ctaSecondary': 'LinkedIn Profile',
+    'hero.ctaSecondary': 'LinkedIn',
     'metrics.expLabel': 'Dev Experience',
     'metrics.buildsLabel': 'Featured Builds',
     'metrics.modulesLabel': 'Verified Deliverables',
-    'metrics.certsLabel': 'Verified Credentials',
     'terminal.hint': 'Select a command tab above to inspect verified profile data',
     'projects.eyebrow': '01 / SELECTED BUILDS & REPOSITORIES',
     'projects.title': 'Applied AI, Full-Stack & Automation Systems',
@@ -271,8 +275,8 @@ const I18N = {
     'cred.cognitusDesc': '8 of 9 modules verified (Modules 1–9) plus final project delivered (Module 10). Focused on AI agents, orchestration, memory, tool integration, and automation.',
     'cred.lociDesc': 'Participated in circulation sessions for the Convocatoria Departamental de Estímulos 2026 winning project: community landscape workshop (Salento) and stakeholder panel (Museo del Oro Quimbaya).',
     'cred.show': 'Show credential',
-    'skills.eyebrow': '05 / CAPABILITY MATRIX',
-    'skills.title': 'Where Technology Meets Sector Strategy',
+    'skills.eyebrow': '05 / TECHNICAL STACK',
+    'skills.title': 'Core Stack & Engineering Tools',
     'skills.aiTitle': 'AI & Automation',
     'skills.talentTitle': 'Frontend & Mobile Web',
     'skills.energyTitle': 'Backend, Data & QA',
@@ -282,9 +286,10 @@ const I18N = {
     'contact.copy': 'Copy',
     'contact.copied': 'Copied!',
     'contact.sendEmail': 'Send Email ↗',
-    'footer.note': 'Built strictly from verified LinkedIn & credential records'
+    'footer.note': 'Built strictly from verified GitHub repositories & credential records'
   },
   es: {
+    'a11y.skip': 'Saltar al contenido principal',
     'nav.projects': 'Proyectos',
     'nav.lab': 'Lab Agéntico',
     'nav.exp': 'Arquitectura',
@@ -294,11 +299,10 @@ const I18N = {
     'hero.status': 'HOUSTON, TX · DESARROLLO DE SOFTWARE, AGENTES DE IA Y AUTOMATIZACIÓN',
     'hero.lead': '4 años construyendo aplicaciones web, agentes autónomos locales de IA, herramientas multimodales y flujos automatizados con Python, TypeScript, React, FastAPI, Supabase y PostgreSQL.',
     'hero.ctaPrimary': 'Ver Proyectos Destacados',
-    'hero.ctaSecondary': 'Perfil de LinkedIn',
+    'hero.ctaSecondary': 'LinkedIn',
     'metrics.expLabel': 'Exp. Desarrollo',
     'metrics.buildsLabel': 'Proyectos Destacados',
     'metrics.modulesLabel': 'Entregables Verificados',
-    'metrics.certsLabel': 'Credenciales Verificadas',
     'terminal.hint': 'Selecciona una pestaña para inspeccionar los datos verificados',
     'projects.eyebrow': '01 / PROYECTOS Y REPOSITORIOS SELECCIONADOS',
     'projects.title': 'Sistemas de IA Aplicada, Full-Stack y Automatización',
@@ -324,8 +328,8 @@ const I18N = {
     'cred.cognitusDesc': '8 de 9 módulos verificados (Módulos 1–9) más proyecto final entregado (Módulo 10). Enfoque en agentes de IA, orquestación, memoria, herramientas y automatización.',
     'cred.lociDesc': 'Participación en jornadas de circulación del proyecto ganador de la Convocatoria Departamental de Estímulos 2026: taller comunitario en Salento y conversatorio en el Museo del Oro Quimbaya.',
     'cred.show': 'Ver credencial',
-    'skills.eyebrow': '05 / MATRIZ DE CAPACIDADES',
-    'skills.title': 'Donde la Tecnología Encuentra la Estrategia Sectorial',
+    'skills.eyebrow': '05 / STACK TÉCNICO',
+    'skills.title': 'Stack Principal y Herramientas de Ingeniería',
     'skills.aiTitle': 'IA y Automatización',
     'skills.talentTitle': 'Frontend y Web Móvil',
     'skills.energyTitle': 'Backend, Datos y QA',
@@ -335,7 +339,7 @@ const I18N = {
     'contact.copy': 'Copiar',
     'contact.copied': '¡Copiado!',
     'contact.sendEmail': 'Enviar Correo ↗',
-    'footer.note': 'Creado estrictamente a partir de LinkedIn y certificados verificados'
+    'footer.note': 'Creado a partir de repositorios de GitHub y credenciales verificadas'
   }
 };
 
@@ -374,8 +378,8 @@ function renderProjects() {
             <ul class="project-stack">
               ${p.stack.map((s) => `<li>${s}</li>`).join('')}
             </ul>
-            <div class="project-footer" style="margin-top: 1rem;">
-              <span class="mono muted" style="font-size: 0.72rem;">@jmtechquindio</span>
+            <div class="project-footer">
+              <span class="mono muted project-handle">@jmtechquindio</span>
               <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project-link">${viewRepo}</a>
             </div>
           </div>
@@ -437,7 +441,9 @@ function applyLanguage(lang) {
     if (dict[key]) el.textContent = dict[key];
   });
   document.querySelectorAll('.lang-btn').forEach((btn) => {
-    btn.classList.toggle('active', btn.dataset.lang === lang);
+    const isActive = btn.dataset.lang === lang;
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-pressed', String(isActive));
   });
   renderProjects();
   renderModules();
@@ -481,6 +487,22 @@ document.querySelectorAll('.filter-chip:not(.proj-filter)').forEach((chip) => {
 document.querySelectorAll('.lang-btn').forEach((btn) => {
   btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
 });
+
+// Mobile menu toggle
+const menuToggle = document.getElementById('menu-toggle');
+const primaryNav = document.getElementById('primary-nav');
+if (menuToggle && primaryNav) {
+  menuToggle.addEventListener('click', () => {
+    const isOpen = primaryNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+  });
+  primaryNav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      primaryNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
 
 // Copy email button
 const copyBtn = document.getElementById('copy-email-btn');

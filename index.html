@@ -5,12 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jorge Alberto Aristizabal Moreno — Software Developer, Agentic AI &amp; Automation</title>
   <meta name="description" content="Portfolio of Jorge Alberto Aristizabal Moreno: 4 years building software systems, full-stack web apps, local AI agents, and workflow automation." />
+  <meta name="theme-color" content="#0f1917" />
+  <link rel="canonical" href="https://jmtechquindio.github.io/jorge-aristizabal-portfolio/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23121b19'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%23f3efe6'%3EJA%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jmtechquindio.github.io/jorge-aristizabal-portfolio/" />
+  <meta property="og:title" content="Jorge Alberto Aristizabal Moreno — Software Developer, Agentic AI &amp; Automation" />
+  <meta property="og:description" content="4 years building software applications, autonomous local AI agents, multimodal web tools, and automated workflows." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Jorge Alberto Aristizabal Moreno — Software Developer, Agentic AI &amp; Automation" />
+  <meta name="twitter:description" content="Selected builds: Mi IA Libre, Web Design Bot, EventPass QR, JUSTICE-IA, GEOARQCOL &amp; more." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body id="top">
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to main content</a>
   <div class="grid-backdrop" aria-hidden="true"></div>
 
   <!-- Top Navigation -->
@@ -21,23 +34,28 @@
         <span class="brand-text">jorge.aristizabal</span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
         <a href="#projects" data-i18n="nav.projects">Projects</a>
         <a href="#curriculum" data-i18n="nav.lab">Agentic Lab</a>
         <a href="#experience" data-i18n="nav.exp">Architecture</a>
         <a href="#credentials" data-i18n="nav.cred">Credentials</a>
-        <a href="#stack" data-i18n="nav.stack">Capabilities</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
         <a href="#contact" class="nav-cta" data-i18n="nav.contact">Connect</a>
       </nav>
 
-      <div class="lang-switch" role="group" aria-label="Language switch">
-        <button type="button" class="lang-btn active" data-lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="es">ES</button>
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
   </header>
 
-  <main id="top">
+  <main id="main-content">
     <!-- Hero Section -->
     <section class="hero container">
       <div class="hero-copy reveal">
@@ -57,8 +75,12 @@
 
         <div class="hero-actions">
           <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaPrimary">View Featured Builds</a>
+          <a href="https://github.com/jmtechquindio" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>GitHub</span>
+            <span aria-hidden="true">↗</span>
+          </a>
           <a href="https://www.linkedin.com/in/jorgearistizabal/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-            <span data-i18n="hero.ctaSecondary">LinkedIn Profile</span>
+            <span data-i18n="hero.ctaSecondary">LinkedIn</span>
             <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -236,8 +258,8 @@
     <!-- Capabilities Matrix -->
     <section id="stack" class="section container">
       <div class="section-head reveal">
-        <p class="eyebrow mono" data-i18n="skills.eyebrow">05 / CAPABILITY MATRIX</p>
-        <h2 class="section-title" data-i18n="skills.title">Where Technology Meets Sector Strategy</h2>
+        <p class="eyebrow mono" data-i18n="skills.eyebrow">05 / TECHNICAL STACK</p>
+        <h2 class="section-title" data-i18n="skills.title">Core Stack &amp; Engineering Tools</h2>
       </div>
 
       <div class="capabilities-grid reveal">
@@ -293,7 +315,7 @@
       <div class="contact-card reveal">
         <div>
           <p class="eyebrow mono eyebrow-light" data-i18n="contact.eyebrow">06 / GET IN TOUCH</p>
-          <h2 class="contact-title" data-i18n="contact.title">Let’s build practical systems &amp; high-impact teams.</h2>
+          <h2 class="contact-title" data-i18n="contact.title">Let’s build practical systems &amp; high-impact software.</h2>
           <p class="contact-desc" data-i18n="contact.desc">
             Open to connecting with engineering leaders, founders, and teams building AI agents, workflow automation, and practical full-stack web products.
           </p>
@@ -302,11 +324,14 @@
         <div class="contact-actions">
           <button type="button" id="copy-email-btn" class="btn btn-light">
             <span class="mono">jaaristizabal111@gmail.com</span>
-            <span id="copy-feedback" class="copy-tag" data-i18n="contact.copy">Copy</span>
+            <span id="copy-feedback" class="copy-tag" aria-live="polite" data-i18n="contact.copy">Copy</span>
           </button>
           <a href="https://wa.me/573212257107" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">WhatsApp: +57 321 225 7107 ↗</a>
           <a href="mailto:jaaristizabal111@gmail.com" class="btn btn-outline-light" data-i18n="contact.sendEmail">Send Email ↗</a>
-          <a href="https://www.linkedin.com/in/jorgearistizabal/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">LinkedIn ↗</a>
+          <div class="contact-social-row">
+            <a href="https://github.com/jmtechquindio" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/jorgearistizabal/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">LinkedIn ↗</a>
+          </div>
         </div>
       </div>
     </section>
@@ -314,7 +339,7 @@
 
   <footer class="site-footer container">
     <p class="mono muted">© <span id="year"></span> Jorge Alberto Aristizabal Moreno · Houston, Texas, United States</p>
-    <p class="mono muted" data-i18n="footer.note">Built strictly from verified LinkedIn &amp; credential records</p>
+    <p class="mono muted" data-i18n="footer.note">Built strictly from verified GitHub repositories &amp; credential records</p>
   </footer>
 
   <script src="app.js"></script>
