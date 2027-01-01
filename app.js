@@ -79,7 +79,8 @@ const PROJECTS = [
     stage: { en: 'FULL-STACK AI', es: 'IA FULL-STACK', cls: 'stage-active' },
     index: 'BUILD_02',
     name: 'Web Design Bot',
-    url: 'https://github.com/jmtechquindio/web-design-bot',
+    url: '',
+    isPrivate: true,
     desc: {
       en: 'Intelligent full-stack builder that designs, codes, tests, exports, and publishes websites from PDF, guided wizard, voice/audio, or image references—via web studio or Telegram bot. Includes WCAG AA contrast checks, sandbox preview, A/B/C comparison, and automated tsc + Vite QA builds.',
       es: 'Herramienta full-stack inteligente para diseñar, programar, probar, exportar y publicar sitios web desde PDF, asistente guiado, voz/audio o imagen (estudio web o bot de Telegram). Incluye contraste WCAG AA, vista previa en sandbox, comparador A/B/C y QA automatizado.'
@@ -308,6 +309,7 @@ const I18N = {
     'projects.filterTerr': 'Science & Territory',
     'projects.viewRepo': 'GitHub ↗',
     'projects.viewDemo': 'Live Demo ↗',
+    'projects.privateRepo': 'Private Repo',
     'lab.eyebrow': '02 / APPLIED AGENTIC DEVELOPMENT',
     'lab.title': '10-Module Agentic Architecture Lab',
     'lab.desc': 'Structured progression completed through Fundación Cognitus (Curso de Desarrollo Agéntico para Pymes, Dec 2026): 8 of 9 verified deliverables (88.9%) plus the final Module 10 production project delivered.',
@@ -364,6 +366,7 @@ const I18N = {
     'projects.filterTerr': 'Ciencia y Territorio',
     'projects.viewRepo': 'GitHub ↗',
     'projects.viewDemo': 'Demo en vivo ↗',
+    'projects.privateRepo': 'Repo privado',
     'lab.eyebrow': '02 / DESARROLLO AGÉNTICO APLICADO',
     'lab.title': 'Laboratorio de Arquitectura Agéntica (10 Módulos)',
     'lab.desc': 'Progresión estructurada en Fundación Cognitus (Curso de Desarrollo Agéntico para Pymes, dic 2026): 8 de 9 entregables verificados (88,9 %) y proyecto final del Módulo 10 entregado.',
@@ -416,6 +419,7 @@ function renderProjects() {
   const filtered = PROJECTS.filter((p) => currentProjectFilter === 'all' || p.category === currentProjectFilter);
   const viewRepo = I18N[currentLang]['projects.viewRepo'];
   const viewDemo = I18N[currentLang]['projects.viewDemo'];
+  const privateRepo = I18N[currentLang]['projects.privateRepo'];
   projectsGrid.innerHTML = filtered
     .map(
       (p) => `
@@ -436,7 +440,7 @@ function renderProjects() {
               <span class="mono muted project-handle">@jmtechquindio</span>
               <div class="project-links">
                 ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="project-link project-link-live">${viewDemo}</a>` : ''}
-                <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project-link">${viewRepo}</a>
+                ${p.isPrivate || !p.url ? `<span class="project-link-muted">${privateRepo}</span>` : `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project-link">${viewRepo}</a>`}
               </div>
             </div>
           </div>
