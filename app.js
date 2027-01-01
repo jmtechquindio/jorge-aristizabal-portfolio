@@ -8,8 +8,7 @@ const TERMINAL_VIEWS = {
 Jorge Alberto Aristizabal Moreno
 
 > role
-Senior Recruitment Consultant — Energy & Infrastructure
-+ Applied Agentic AI & Automation Builder
+Software Developer — Agentic AI & Full-Stack Automation
 
 > location
 Houston, Texas, United States
@@ -17,23 +16,24 @@ Houston, Texas, United States
 > education
 BBA in Management · UT Arlington (2007–2011)
 
-> focus
-[ "AI Agents", "Automation", "Oil & Gas",
-  "Power Generation", "Renewables", "Executive Search" ]`,
+> core_stack
+[ "Python", "TypeScript", "React 19", "FastAPI",
+  "Supabase", "PostgreSQL", "Ollama", "Playwright" ]`,
 
   agent: `{
   "profile": "jorge-aristizabal",
-  "domain_years": 4,
-  "sectors": [
-    "oil_and_gas",
-    "power_generation",
-    "renewable_energy",
-    "industrial_manufacturing"
+  "dev_years": 4,
+  "focus": [
+    "ai_agents",
+    "full_stack_web",
+    "workflow_automation",
+    "rag_systems"
   ],
   "ai_training": {
     "cognitus_agentic_course": "88.9% verified (8/9) + M10 capstone",
     "platzi_intro_ai": "12 hrs completed (Aug 2026)"
   },
+  "github": "github.com/jmtechquindio",
   "contact": "jaaristizabal111@gmail.com"
 }`,
 
@@ -149,88 +149,84 @@ const MODULES = [
 
 const EXPERIENCE = [
   {
-    dates: 'Nov 2025 – Present',
-    company: 'Self Employed',
-    location: 'Houston, TX, USA',
+    dates: 'TRACK_01',
+    company: 'Multi-Agent & RAG',
+    location: 'Python · Ollama · LiteLLM',
     title: {
-      en: 'Senior Recruitment Consultant – Energy & Infrastructure',
-      es: 'Senior Recruitment Consultant – Energía e Infraestructura'
+      en: 'Autonomous Local AI Systems',
+      es: 'Sistemas de IA Autónomos Locales'
     },
     bullets: {
       en: [
-        'Focus on executive search, talent sourcing, and strategic relationship development across energy and infrastructure.',
-        'Identify and engage senior executives, engineering leaders, and experienced industry professionals.',
-        'Develop targeted talent sourcing strategies across oil & gas, power generation, renewables, and infrastructure.',
-        'Conduct industry research and evaluate professional backgrounds with discretion and a consultative approach.'
+        'Orchestrate multi-role agent pipelines (Researcher -> Builder -> QA Reviewer) running locally with Ollama or free APIs via LiteLLM.',
+        'Build lightweight RAG memory indexing .txt, .md, and .pdf files with safe workspace file tools and progressive SKILL.md loading.',
+        'Enforce evidence-first legal and technical responses using PostgreSQL + pgvector and hybrid model routing (Groq / Gemini).'
       ],
       es: [
-        'Búsqueda ejecutiva, talent sourcing y desarrollo de relaciones estratégicas en energía e infraestructura.',
-        'Identificación y acercamiento con ejecutivos senior, líderes de ingeniería y especialistas de la industria.',
-        'Estrategias de sourcing enfocadas en oil & gas, generación eléctrica, energías renovables e infraestructura.',
-        'Investigación de industria y evaluación de perfiles con discreción y enfoque consultivo.'
+        'Orquestación de pipelines multi-agente (Investigador -> Constructor -> Revisor QA) en local con Ollama o APIs gratuitas vía LiteLLM.',
+        'Memoria RAG ligera sobre archivos .txt, .md y .pdf con herramientas seguras y carga progresiva de SKILL.md.',
+        'Respuestas basadas en evidencia con PostgreSQL + pgvector y enrutamiento híbrido (Groq / Gemini).'
       ]
     }
   },
   {
-    dates: 'Apr 2021 – Oct 2025',
-    company: 'Self Employed',
-    location: 'Houston, TX, USA',
+    dates: 'TRACK_02',
+    company: 'SaaS & Web Builders',
+    location: 'React 19 · TypeScript · Supabase',
     title: {
-      en: 'Energy Recruitment Consultant',
-      es: 'Consultor de Reclutamiento Energético'
+      en: 'Full-Stack Applications & Multimodal Tools',
+      es: 'Aplicaciones Full-Stack y Herramientas Multimodales'
     },
     bullets: {
       en: [
-        'Delivered talent sourcing, recruitment consulting, and relationship development across energy and infrastructure.',
-        'Identified experienced professionals across oil & gas, power generation, renewable energy, and engineering.',
-        'Conducted talent research and targeted candidate sourcing for technical and senior industry roles.'
+        'Build multi-tenant event platforms with signed QR validation, Row-Level Security (RLS), transactional RPCs, and mobile PWA scanners.',
+        'Create multimodal website builders ingesting PDFs, voice notes, images, or guided wizards with live sandbox previews.',
+        'Apply WCAG AA contrast validation, clean modular TypeScript, and automated tsc + Vite build checks.'
       ],
       es: [
-        'Consultoría de reclutamiento, sourcing de talento y relaciones profesionales en energía e infraestructura.',
-        'Identificación de profesionales en oil & gas, generación de energía, renovables e ingeniería.',
-        'Investigación de talento y sourcing dirigido para perfiles técnicos y senior.'
+        'Plataformas multievento con QR firmado, seguridad RLS, RPC transaccionales y escáner PWA móvil.',
+        'Constructores web multimodales desde PDF, voz, imágenes o asistente guiado con vista previa en sandbox.',
+        'Validación de contraste WCAG AA, TypeScript modular y compilaciones automáticas con tsc + Vite.'
       ]
     }
   },
   {
-    dates: 'Aug 2016 – Mar 2021',
-    company: 'TYPEFACTORY (Self Employment)',
-    location: 'Houston, TX, USA',
+    dates: 'TRACK_03',
+    company: 'Bots & Automation',
+    location: 'Telegram · FastAPI · Express',
     title: {
-      en: 'Recruitment Consultant',
-      es: 'Consultor de Reclutamiento'
+      en: 'Workflow Orchestration & Automated QA',
+      es: 'Orquestación de Flujos y QA Automatizado'
     },
     bullets: {
       en: [
-        'Supported recruitment and talent sourcing across technical, engineering, and business operations.',
-        'Identified and screened candidates, partnered with hiring managers, and coordinated interviews.',
-        'Developed client and candidate relationships while maintaining active talent pipelines.'
+        'Connect Telegram bots to backend workflows for voice-to-site generation, automated publishing, and outreach pipelines.',
+        'Automate verification using Vitest, React Testing Library, Playwright end-to-end tests, and GitHub Actions.',
+        'Deploy static web apps with zero-build overhead on GitHub Pages with clean documentation and rollback safety.'
       ],
       es: [
-        'Reclutamiento y sourcing en operaciones técnicas, ingeniería y negocios.',
-        'Identificación y filtro de candidatos, coordinación con hiring managers y entrevistas.',
-        'Construcción de relaciones con clientes y mantenimiento de pipelines activos.'
+        'Integración de bots de Telegram con flujos backend para generación desde voz, publicación y automatización.',
+        'Pruebas automatizadas con Vitest, React Testing Library, Playwright y GitHub Actions.',
+        'Despliegues estáticos rápidos en GitHub Pages con documentación clara y rollback seguro.'
       ]
     }
   },
   {
-    dates: 'Jul 2011 – Jul 2016',
-    company: 'Recruitment Specialists South Africa Pty Ltd',
-    location: 'Houston, TX, USA',
+    dates: 'TRACK_04',
+    company: 'Architecture & Data',
+    location: 'ES Modules · Godot 4.x · JSON',
     title: {
-      en: 'Recruitment Specialist – Industrial Manufacturing',
-      es: 'Especialista de Reclutamiento – Manufactura Industrial'
+      en: 'Zero-Build Web & Structured Knowledge Systems',
+      es: 'Web Sin Compilación y Sistemas de Conocimiento Estructurado'
     },
     bullets: {
       en: [
-        'Supported recruitment across industrial manufacturing, engineering, and business operations.',
-        'Screened manufacturing and technical candidates while maintaining accurate candidate records.',
-        'Collaborated with hiring teams across the industrial sector.'
+        'Design fast zero-build SPAs using native HTML5, CSS3 oklch design tokens, and ES Modules.',
+        'Structure decoupled JSON territorial and heritage datasets for web platforms and Godot 4.x GDScript architectures.'
       ],
       es: [
-        'Soporte de reclutamiento en manufactura industrial, ingeniería y operaciones.',
-        'Evaluación de perfiles técnicos y de manufactura, y gestión de registros de candidatos.',
-        'Colaboración con equipos de contratación en el sector industrial.'
+        'Diseño de SPAs rápidas sin compilación con HTML5 nativo, tokens CSS oklch y ES Modules.',
+        'Modelado de bases de conocimiento JSON desacopladas para web y arquitectura Godot 4.x / GDScript.'
       ]
     }
   }
@@ -240,15 +236,15 @@ const I18N = {
   en: {
     'nav.projects': 'Projects',
     'nav.lab': 'Agentic Lab',
-    'nav.exp': 'Trajectory',
+    'nav.exp': 'Architecture',
     'nav.cred': 'Credentials',
-    'nav.stack': 'Capabilities',
+    'nav.stack': 'Stack',
     'nav.contact': 'Connect',
-    'hero.status': 'HOUSTON, TX · OPEN TO AI AUTOMATION & ENERGY ROLES',
-    'hero.lead': '4 years leading executive search across oil & gas, power generation, and renewables—now building practical AI agents, automation workflows, and reliable software systems for real-world operations.',
+    'hero.status': 'HOUSTON, TX · SOFTWARE DEVELOPMENT, AI AGENTS & AUTOMATION',
+    'hero.lead': '4 years building software applications, autonomous local AI agents, multimodal web tools, and automated workflows using Python, TypeScript, React, FastAPI, Supabase, and PostgreSQL.',
     'hero.ctaPrimary': 'View Featured Builds',
     'hero.ctaSecondary': 'LinkedIn Profile',
-    'metrics.expLabel': 'Sector Experience',
+    'metrics.expLabel': 'Dev Experience',
     'metrics.buildsLabel': 'Featured Builds',
     'metrics.modulesLabel': 'Verified Deliverables',
     'metrics.certsLabel': 'Verified Credentials',
@@ -269,9 +265,9 @@ const I18N = {
     'lab.filterPending': 'Unverified (1)',
     'lab.note': 'Data reflects the official Fundación Cognitus certificate issued December 19, 2026. Fundación Cognitus is not an academic institution, and this certificate is a record of attendance rather than an academic degree.',
     'lab.verifyLink': 'Verify certificate status',
-    'exp.eyebrow': '03 / DOMAIN TRAJECTORY',
-    'exp.title': '4 Years Connecting Technical Talent & Energy Infrastructure',
-    'exp.desc': 'A consultative foundation across industrial manufacturing, engineering, oil & gas, power generation, and renewable energy—bringing real business domain understanding into AI and automation.',
+    'exp.eyebrow': '03 / ENGINEERING APPROACH',
+    'exp.title': 'How I Design & Ship Reliable Software Systems',
+    'exp.desc': 'Practical, modular engineering across local-first AI agents, full-stack SaaS apps, automated testing pipelines, and zero-dependency web architectures.',
     'cred.eyebrow': '04 / EDUCATION & CREDENTIALS',
     'cred.title': 'Verified Learning & Academic Foundation',
     'cred.utaDesc': 'Focused on management, human resources, organizational behavior, and business communication. Developed core foundations in talent acquisition, leadership development, and relationship management.',
@@ -281,11 +277,11 @@ const I18N = {
     'skills.eyebrow': '05 / CAPABILITY MATRIX',
     'skills.title': 'Where Technology Meets Sector Strategy',
     'skills.aiTitle': 'AI & Automation',
-    'skills.talentTitle': 'Talent & Business',
-    'skills.energyTitle': 'Energy & Industry',
+    'skills.talentTitle': 'Frontend & Mobile Web',
+    'skills.energyTitle': 'Backend, Data & QA',
     'contact.eyebrow': '06 / GET IN TOUCH',
-    'contact.title': 'Let’s build practical systems & high-impact teams.',
-    'contact.desc': 'Open to connecting with engineering leaders, business executives, founders, and teams exploring AI agents, workflow automation, or senior energy talent strategy.',
+    'contact.title': 'Let’s build practical systems & high-impact software.',
+    'contact.desc': 'Open to connecting with engineering leaders, founders, and teams building AI agents, workflow automation, and practical full-stack web products.',
     'contact.copy': 'Copy',
     'contact.copied': 'Copied!',
     'contact.sendEmail': 'Send Email ↗',
@@ -294,15 +290,15 @@ const I18N = {
   es: {
     'nav.projects': 'Proyectos',
     'nav.lab': 'Lab Agéntico',
-    'nav.exp': 'Trayectoria',
+    'nav.exp': 'Arquitectura',
     'nav.cred': 'Credenciales',
-    'nav.stack': 'Capacidades',
+    'nav.stack': 'Stack',
     'nav.contact': 'Contacto',
-    'hero.status': 'HOUSTON, TX · ABIERTO A PROYECTOS DE IA, AUTOMATIZACIÓN Y ENERGÍA',
-    'hero.lead': '4 años en búsqueda ejecutiva para petróleo y gas, generación eléctrica y energías renovables — ahora construyendo agentes de IA, flujos de automatización y soluciones prácticas para operaciones reales.',
+    'hero.status': 'HOUSTON, TX · DESARROLLO DE SOFTWARE, AGENTES DE IA Y AUTOMATIZACIÓN',
+    'hero.lead': '4 años construyendo aplicaciones web, agentes autónomos locales de IA, herramientas multimodales y flujos automatizados con Python, TypeScript, React, FastAPI, Supabase y PostgreSQL.',
     'hero.ctaPrimary': 'Ver Proyectos Destacados',
     'hero.ctaSecondary': 'Perfil de LinkedIn',
-    'metrics.expLabel': 'Experiencia Sectorial',
+    'metrics.expLabel': 'Exp. Desarrollo',
     'metrics.buildsLabel': 'Proyectos Destacados',
     'metrics.modulesLabel': 'Entregables Verificados',
     'metrics.certsLabel': 'Credenciales Verificadas',
@@ -323,9 +319,9 @@ const I18N = {
     'lab.filterPending': 'Sin verificar (1)',
     'lab.note': 'Datos tomados del certificado oficial de Fundación Cognitus (19 de diciembre de 2026). Fundación Cognitus no es una entidad académica y este certificado no equivale a un título académico.',
     'lab.verifyLink': 'Verificar estado del certificado',
-    'exp.eyebrow': '03 / TRAYECTORIA SECTORIAL',
-    'exp.title': '4 Años Conectando Talento Técnico e Infraestructura Energética',
-    'exp.desc': 'Base consultiva en manufactura industrial, ingeniería, oil & gas, generación eléctrica y energías renovables — llevando conocimiento real de negocio a la IA y la automatización.',
+    'exp.eyebrow': '03 / ENFOQUE DE INGENIERÍA',
+    'exp.title': 'Cómo Diseño y Construyo Sistemas Confiables',
+    'exp.desc': 'Ingeniería práctica y modular en agentes de IA locales, aplicaciones SaaS full-stack, pruebas automatizadas y arquitecturas web sin dependencias.',
     'cred.eyebrow': '04 / EDUCACIÓN Y CREDENCIALES',
     'cred.title': 'Formación Verificada y Base Académica',
     'cred.utaDesc': 'Enfoque en administración, recursos humanos, comportamiento organizacional y comunicación empresarial. Base en adquisición de talento, liderazgo y gestión de relaciones.',
@@ -335,11 +331,11 @@ const I18N = {
     'skills.eyebrow': '05 / MATRIZ DE CAPACIDADES',
     'skills.title': 'Donde la Tecnología Encuentra la Estrategia Sectorial',
     'skills.aiTitle': 'IA y Automatización',
-    'skills.talentTitle': 'Talento y Negocio',
-    'skills.energyTitle': 'Energía e Industria',
+    'skills.talentTitle': 'Frontend y Web Móvil',
+    'skills.energyTitle': 'Backend, Datos y QA',
     'contact.eyebrow': '06 / CONTACTO',
-    'contact.title': 'Construyamos sistemas prácticos y equipos de alto impacto.',
-    'contact.desc': 'Abierto a conectar con líderes de ingeniería, ejecutivos, fundadores y equipos interesados en agentes de IA, automatización o talento estratégico para energía.',
+    'contact.title': 'Construyamos sistemas prácticos y software de alto impacto.',
+    'contact.desc': 'Abierto a conectar con líderes de ingeniería, fundadores y equipos interesados en agentes de IA, automatización y productos web full-stack.',
     'contact.copy': 'Copiar',
     'contact.copied': '¡Copiado!',
     'contact.sendEmail': 'Enviar Correo ↗',
