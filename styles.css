@@ -880,8 +880,13 @@ body {
 /* Credentials Grid */
 .credentials-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
+}
+
+.cred-featured {
+  background: var(--bg-elevated);
+  border-color: var(--ink);
 }
 
 .cred-card {

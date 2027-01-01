@@ -8,23 +8,29 @@ const TERMINAL_VIEWS = {
 Jorge Alberto Aristizabal Moreno
 
 > role
-Software Developer — Agentic AI & Full-Stack Automation
+Junior Developer (QA & Test Automation)
++ Agentic AI & Full-Stack Builder
 
 > location
 Armenia, Quindío, Colombia
 
+> education
+SENA · ADSI Technologist (2020–2022)
+
 > core_stack
 [ "Python", "TypeScript", "React 19", "FastAPI",
-  "Supabase", "PostgreSQL", "Ollama", "Playwright" ]`,
+  "Cypress", "Playwright", "Supabase", "Ollama" ]`,
 
   agent: `{
   "profile": "jorge-aristizabal",
   "dev_years": 4,
+  "experience": "Fluvip — Junior Developer (May 2022 – Jan 2025)",
+  "education": "SENA — ADSI (Oct 2020 – Dec 2022)",
   "focus": [
     "ai_agents",
+    "test_automation",
     "full_stack_web",
-    "workflow_automation",
-    "rag_systems"
+    "workflow_automation"
   ],
   "ai_training": {
     "cognitus_agentic_course": "88.9% verified (8/9) + M10 capstone",
@@ -167,6 +173,31 @@ const MODULES = [
 
 const EXPERIENCE = [
   {
+    dates: 'May 2022 – Jan 2025',
+    company: 'Fluvip',
+    location: 'QA & AI Automation',
+    title: {
+      en: 'Junior Developer — QA, Test Automation & AI Models',
+      es: 'Junior Developer — QA, Automatización e IA'
+    },
+    bullets: {
+      en: [
+        'Automated end-to-end (E2E) tests with Cypress, reducing manual testing efforts by 40%.',
+        'Identified and documented 150+ bugs, contributing to a 25% decrease in production issues.',
+        'Collaborated with developers to improve Brand Detector and Fluyebot models, boosting model accuracy by 15%.',
+        'Enhanced QA processes by defining acceptance criteria and creating test cases, achieving a 20% faster bug resolution rate.',
+        'Supported AI and data analysis projects for social media and influencer marketing platforms, increasing customer satisfaction scores by 12%.'
+      ],
+      es: [
+        'Automatización de pruebas end-to-end (E2E) con Cypress, reduciendo el esfuerzo de pruebas manuales en un 40%.',
+        'Identificación y documentación de 150+ bugs, contribuyendo a una reducción del 25% en incidencias en producción.',
+        'Colaboración con desarrolladores para mejorar los modelos Brand Detector y Fluyebot, aumentando su precisión en un 15%.',
+        'Mejora de procesos de QA definiendo criterios de aceptación y casos de prueba, logrando un 20% más de rapidez en la resolución de bugs.',
+        'Apoyo en proyectos de IA y análisis de datos para plataformas de social media e influencer marketing, aumentando la satisfacción del cliente en un 12%.'
+      ]
+    }
+  },
+  {
     dates: 'TRACK_01',
     company: 'Multi-Agent & RAG',
     location: 'Python · Ollama · LiteLLM',
@@ -285,11 +316,12 @@ const I18N = {
     'lab.filterPending': 'Unverified (1)',
     'lab.note': 'Data reflects the official Fundación Cognitus certificate issued December 19, 2026. Fundación Cognitus is not an academic institution, and this certificate is a record of attendance rather than an academic degree.',
     'lab.verifyLink': 'Verify certificate status',
-    'exp.eyebrow': '03 / ENGINEERING APPROACH',
-    'exp.title': 'How I Design & Ship Reliable Software Systems',
-    'exp.desc': 'Practical, modular engineering across local-first AI agents, full-stack SaaS apps, automated testing pipelines, and zero-dependency web architectures.',
-    'cred.eyebrow': '04 / CREDENTIALS & CERTIFICATIONS',
-    'cred.title': 'Verified AI & Technical Credentials',
+    'exp.eyebrow': '03 / EXPERIENCE & ENGINEERING',
+    'exp.title': 'Professional QA & Software Engineering Experience',
+    'exp.desc': 'Hands-on delivery automating end-to-end tests, improving AI model accuracy, and building modular full-stack and agentic systems.',
+    'cred.eyebrow': '04 / EDUCATION & CERTIFICATIONS',
+    'cred.title': 'Technical Education & AI Credentials',
+    'cred.senaDesc': 'Associate / Technologist degree in Information Systems Analysis and Development covering software engineering, databases, system design, testing, and application deployment.',
     'cred.cognitusDesc': '8 of 9 modules verified (Modules 1–9) plus final project delivered (Module 10). Focused on AI agents, orchestration, memory, tool integration, and automation.',
     'cred.show': 'Show credential',
     'skills.eyebrow': '05 / TECHNICAL STACK',
@@ -340,11 +372,12 @@ const I18N = {
     'lab.filterPending': 'Sin verificar (1)',
     'lab.note': 'Datos tomados del certificado oficial de Fundación Cognitus (19 de diciembre de 2026). Fundación Cognitus no es una entidad académica y este certificado no equivale a un título académico.',
     'lab.verifyLink': 'Verificar estado del certificado',
-    'exp.eyebrow': '03 / ENFOQUE DE INGENIERÍA',
-    'exp.title': 'Cómo Diseño y Construyo Sistemas Confiables',
-    'exp.desc': 'Ingeniería práctica y modular en agentes de IA locales, aplicaciones SaaS full-stack, pruebas automatizadas y arquitecturas web sin dependencias.',
-    'cred.eyebrow': '04 / CREDENCIALES Y CERTIFICACIONES',
-    'cred.title': 'Credenciales Técnicas y de IA Verificadas',
+    'exp.eyebrow': '03 / EXPERIENCIA E INGENIERÍA',
+    'exp.title': 'Experiencia Profesional en QA e Ingeniería de Software',
+    'exp.desc': 'Entrega práctica automatizando pruebas end-to-end, mejorando precisión de modelos de IA y construyendo sistemas full-stack y agénticos.',
+    'cred.eyebrow': '04 / EDUCACIÓN Y CERTIFICACIONES',
+    'cred.title': 'Formación Técnica y Credenciales de IA',
+    'cred.senaDesc': 'Tecnólogo en Análisis y Desarrollo de Sistemas de la Información (ADSI): ingeniería de software, bases de datos, diseño de sistemas, pruebas y despliegue de aplicaciones.',
     'cred.cognitusDesc': '8 de 9 módulos verificados (Módulos 1–9) más proyecto final entregado (Módulo 10). Enfoque en agentes de IA, orquestación, memoria, herramientas y automatización.',
     'cred.show': 'Ver credencial',
     'skills.eyebrow': '05 / STACK TÉCNICO',
