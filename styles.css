@@ -685,6 +685,13 @@ body {
   font-size: 0.72rem;
 }
 
+.project-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
 .project-link {
   font-family: var(--font-mono);
   font-size: 0.78rem;
@@ -694,6 +701,10 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
+}
+
+.project-link-live {
+  color: var(--teal);
 }
 
 .project-link:hover {

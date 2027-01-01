@@ -60,6 +60,7 @@ const PROJECTS = [
     index: 'BUILD_01',
     name: 'Mi IA Libre',
     url: 'https://github.com/jmtechquindio/mi-ia-libre',
+    demo: 'https://jmtechquindio.github.io/mi-ia-libre/',
     desc: {
       en: 'Modular autonomous local AI agency running 100% on-device with Ollama or free APIs via LiteLLM. Orchestrates Researcher -> Builder -> QA Reviewer agents with local RAG memory (.txt/.md/.pdf), safe workspace file tools, and progressive SKILL.md loading.',
       es: 'Agencia autónoma local de IA que corre 100% en equipo con Ollama o APIs gratuitas vía LiteLLM. Orquesta 3 roles (Investigador -> Constructor -> Revisor QA) con memoria RAG local (.txt/.md/.pdf), herramientas seguras y carga progresiva de SKILL.md.'
@@ -86,6 +87,7 @@ const PROJECTS = [
     index: 'BUILD_03',
     name: 'EventPass QR',
     url: 'https://github.com/jmtechquindio/eventpass-qr',
+    demo: 'https://jmtechquindio.github.io/eventpass-qr/',
     desc: {
       en: 'Multi-tenant event registration and real-time access control SaaS with cryptographically signed QR badges, custom branding, mobile-ready PWA scanner, PDF/Excel exports, Supabase RLS/RPC backend, and Vitest + Playwright test coverage.',
       es: 'Plataforma SaaS multievento de registro y control de acceso en tiempo real con QR criptográficamente seguros, branding personalizable, PWA móvil para escaneo, exportación PDF/Excel, Supabase (RLS/RPC) y pruebas con Vitest y Playwright.'
@@ -99,6 +101,7 @@ const PROJECTS = [
     index: 'BUILD_04',
     name: 'JUSTICE-IA',
     url: 'https://github.com/jmtechquindio/justice-ia',
+    demo: 'https://jmtechquindio.github.io/justice-ia/',
     desc: {
       en: 'Free public legal guidance and research platform for Colombia (constitutional, labor, consumer, and transit wave 1). Evidence-first rule: prefers stating insufficient evidence over hallucinating legal answers. Built with FastAPI, PostgreSQL 16 + pgvector, and decoupled hybrid AI routing.',
       es: 'Plataforma pública gratuita de orientación e investigación jurídica para Colombia (constitucional, laboral, consumidor y tránsito). Prioriza evidencia antes que alucinaciones. Arquitectura con FastAPI, PostgreSQL 16 + pgvector y motor IA híbrido.'
@@ -112,6 +115,7 @@ const PROJECTS = [
     index: 'BUILD_05',
     name: 'GEOARQCOL & Colombia Fósil',
     url: 'https://github.com/jmtechquindio/geoarqcol',
+    demo: 'https://geoarqcol.lat/',
     desc: {
       en: 'Zero-build ES Modules geoarchaeology platform (oklch CSS tokens, ICANH/SGC protocols) paired with the Colombia Fósil web & Telegram bot ecosystem powered by React, Express, TypeScript, and Gemini for scientific outreach and heritage documentation.',
       es: 'Plataforma de geoarqueología sin compilación (ES Modules, tokens oklch, protocolos ICANH/SGC) junto al ecosistema web y bot de Telegram Colombia Fósil con React, Express, TypeScript y Gemini para divulgación científica y patrimonio.'
@@ -125,6 +129,7 @@ const PROJECTS = [
     index: 'BUILD_06',
     name: 'Los Secretos de la Montaña',
     url: 'https://github.com/jmtechquindio/los-secretos-de-la-montana',
+    demo: 'https://jmtechquindio.github.io/los-secretos-de-la-montana/',
     desc: {
       en: '2D narrative exploration game architecture inspired by Colombia’s UNESCO Coffee Cultural Landscape (ID 1121). Modular Godot 4.x structure with decoupled GDScript systems and structured JSON territorial knowledge bases.',
       es: 'Arquitectura de videojuego narrativo 2D inspirado en el Paisaje Cultural Cafetero (UNESCO ID 1121). Estructura modular en Godot 4.x con sistemas GDScript desacoplados y base de conocimiento territorial en JSON.'
@@ -138,6 +143,7 @@ const PROJECTS = [
     index: 'BUILD_07',
     name: 'Road to Guainía: Aventura Amazónica',
     url: 'https://github.com/jmtechquindio/roadtoguaina',
+    demo: 'https://jmtechquindio.github.io/roadtoguaina/',
     desc: {
       en: '10-level river adventure and skill web game set in Colombia’s Guainía jungle, navigating rocks, whirlpools, and wildlife. Features a custom TypeScript physics & rendering engine, dynamic audio manager, lore & level-select modals, and mobile touch controls.',
       es: 'Juego web de aventura y habilidad fluvial de 10 niveles en la selva del Guainía (Colombia), sorteando rocas, remolinos y fieras. Incluye motor propio de físicas y renderizado en TypeScript, audio dinámico, modales de historia/niveles y controles táctiles.'
@@ -256,6 +262,7 @@ const I18N = {
     'hero.status': 'ARMENIA, QUINDÍO, CO · SOFTWARE DEVELOPMENT, AI AGENTS & AUTOMATION',
     'hero.lead': '4 years building software applications, autonomous local AI agents, multimodal web tools, and automated workflows using Python, TypeScript, React, FastAPI, Supabase, and PostgreSQL.',
     'hero.ctaPrimary': 'View Featured Builds',
+    'hero.ctaResume': 'Resume (PDF)',
     'hero.ctaSecondary': 'LinkedIn',
     'metrics.expLabel': 'Dev Experience',
     'metrics.buildsLabel': 'Featured Builds',
@@ -268,7 +275,8 @@ const I18N = {
     'projects.filterAi': 'AI & Agents',
     'projects.filterFull': 'Full-Stack & SaaS',
     'projects.filterTerr': 'Science & Territory',
-    'projects.viewRepo': 'GitHub Repo ↗',
+    'projects.viewRepo': 'GitHub ↗',
+    'projects.viewDemo': 'Live Demo ↗',
     'lab.eyebrow': '02 / APPLIED AGENTIC DEVELOPMENT',
     'lab.title': '10-Module Agentic Architecture Lab',
     'lab.desc': 'Structured progression completed through Fundación Cognitus (Curso de Desarrollo Agéntico para Pymes, Dec 2026): 8 of 9 verified deliverables (88.9%) plus the final Module 10 production project delivered.',
@@ -295,6 +303,7 @@ const I18N = {
     'contact.copy': 'Copy',
     'contact.copied': 'Copied!',
     'contact.sendEmail': 'Send Email ↗',
+    'contact.resume': 'Download Resume (PDF) ↓',
     'footer.note': 'Built strictly from verified GitHub repositories & credential records'
   },
   es: {
@@ -308,6 +317,7 @@ const I18N = {
     'hero.status': 'ARMENIA, QUINDÍO, CO · DESARROLLO DE SOFTWARE, AGENTES DE IA Y AUTOMATIZACIÓN',
     'hero.lead': '4 años construyendo aplicaciones web, agentes autónomos locales de IA, herramientas multimodales y flujos automatizados con Python, TypeScript, React, FastAPI, Supabase y PostgreSQL.',
     'hero.ctaPrimary': 'Ver Proyectos Destacados',
+    'hero.ctaResume': 'CV ATS (PDF)',
     'hero.ctaSecondary': 'LinkedIn',
     'metrics.expLabel': 'Exp. Desarrollo',
     'metrics.buildsLabel': 'Proyectos Destacados',
@@ -320,7 +330,8 @@ const I18N = {
     'projects.filterAi': 'IA y Agentes',
     'projects.filterFull': 'Full-Stack y SaaS',
     'projects.filterTerr': 'Ciencia y Territorio',
-    'projects.viewRepo': 'Repositorio GitHub ↗',
+    'projects.viewRepo': 'GitHub ↗',
+    'projects.viewDemo': 'Demo en vivo ↗',
     'lab.eyebrow': '02 / DESARROLLO AGÉNTICO APLICADO',
     'lab.title': 'Laboratorio de Arquitectura Agéntica (10 Módulos)',
     'lab.desc': 'Progresión estructurada en Fundación Cognitus (Curso de Desarrollo Agéntico para Pymes, dic 2026): 8 de 9 entregables verificados (88,9 %) y proyecto final del Módulo 10 entregado.',
@@ -347,6 +358,7 @@ const I18N = {
     'contact.copy': 'Copiar',
     'contact.copied': '¡Copiado!',
     'contact.sendEmail': 'Enviar Correo ↗',
+    'contact.resume': 'Descargar CV (PDF) ↓',
     'footer.note': 'Creado a partir de repositorios de GitHub y credenciales verificadas'
   }
 };
@@ -370,6 +382,7 @@ function renderTerminal(tab) {
 function renderProjects() {
   const filtered = PROJECTS.filter((p) => currentProjectFilter === 'all' || p.category === currentProjectFilter);
   const viewRepo = I18N[currentLang]['projects.viewRepo'];
+  const viewDemo = I18N[currentLang]['projects.viewDemo'];
   projectsGrid.innerHTML = filtered
     .map(
       (p) => `
@@ -388,7 +401,10 @@ function renderProjects() {
             </ul>
             <div class="project-footer">
               <span class="mono muted project-handle">@jmtechquindio</span>
-              <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project-link">${viewRepo}</a>
+              <div class="project-links">
+                ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="project-link project-link-live">${viewDemo}</a>` : ''}
+                <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project-link">${viewRepo}</a>
+              </div>
             </div>
           </div>
         </article>
