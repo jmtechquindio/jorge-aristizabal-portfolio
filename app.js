@@ -11,7 +11,7 @@ Jorge Alberto Aristizabal Moreno
 Software Developer — Agentic AI & Full-Stack Automation
 
 > location
-Houston, Texas, United States
+Armenia, Quindío, Colombia
 
 > core_stack
 [ "Python", "TypeScript", "React 19", "FastAPI",
@@ -240,7 +240,7 @@ const I18N = {
     'nav.cred': 'Credentials',
     'nav.stack': 'Stack',
     'nav.contact': 'Connect',
-    'hero.status': 'HOUSTON, TX · SOFTWARE DEVELOPMENT, AI AGENTS & AUTOMATION',
+    'hero.status': 'ARMENIA, QUINDÍO, CO · SOFTWARE DEVELOPMENT, AI AGENTS & AUTOMATION',
     'hero.lead': '4 years building software applications, autonomous local AI agents, multimodal web tools, and automated workflows using Python, TypeScript, React, FastAPI, Supabase, and PostgreSQL.',
     'hero.ctaPrimary': 'View Featured Builds',
     'hero.ctaSecondary': 'LinkedIn',
@@ -292,7 +292,7 @@ const I18N = {
     'nav.cred': 'Credenciales',
     'nav.stack': 'Stack',
     'nav.contact': 'Contacto',
-    'hero.status': 'HOUSTON, TX · DESARROLLO DE SOFTWARE, AGENTES DE IA Y AUTOMATIZACIÓN',
+    'hero.status': 'ARMENIA, QUINDÍO, CO · DESARROLLO DE SOFTWARE, AGENTES DE IA Y AUTOMATIZACIÓN',
     'hero.lead': '4 años construyendo aplicaciones web, agentes autónomos locales de IA, herramientas multimodales y flujos automatizados con Python, TypeScript, React, FastAPI, Supabase y PostgreSQL.',
     'hero.ctaPrimary': 'Ver Proyectos Destacados',
     'hero.ctaSecondary': 'LinkedIn',
