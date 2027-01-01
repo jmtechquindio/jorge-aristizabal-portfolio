@@ -151,6 +151,11 @@ const PROJECTS = [
     name: 'Road to Guainía: Aventura Amazónica',
     url: 'https://github.com/jmtechquindio/roadtoguaina',
     demo: 'https://jmtechquindio.github.io/roadtoguaina/',
+    image: './assets/road-to-guainia-cover.jpg',
+    imageAlt: {
+      en: 'Road to Guainía: Aventura Amazónica game cover artwork',
+      es: 'Portada del juego Road to Guainía: Aventura Amazónica'
+    },
     desc: {
       en: '10-level river adventure and skill web game set in Colombia’s Guainía jungle, navigating rocks, whirlpools, and wildlife. Features a custom TypeScript physics & rendering engine, dynamic audio manager, lore & level-select modals, and mobile touch controls.',
       es: 'Juego web de aventura y habilidad fluvial de 10 niveles en la selva del Guainía (Colombia), sorteando rocas, remolinos y fieras. Incluye motor propio de físicas y renderizado en TypeScript, audio dinámico, modales de historia/niveles y controles táctiles.'
@@ -293,6 +298,7 @@ const I18N = {
     'nav.contact': 'Connect',
     'hero.status': 'ARMENIA, QUINDÍO, CO · SOFTWARE DEVELOPMENT, AI AGENTS & AUTOMATION',
     'hero.lead': '4 years building software applications, autonomous local AI agents, multimodal web tools, and automated workflows using Python, TypeScript, React, FastAPI, Supabase, and PostgreSQL.',
+    'hero.target': 'Targeting: QA Automation (Cypress / Playwright) · Junior Full-Stack · AI Automation · Remote (UTC-5) · EN / ES',
     'hero.ctaPrimary': 'View Featured Builds',
     'hero.ctaResume': 'Resume (PDF)',
     'hero.ctaSecondary': 'LinkedIn',
@@ -350,6 +356,7 @@ const I18N = {
     'nav.contact': 'Contacto',
     'hero.status': 'ARMENIA, QUINDÍO, CO · DESARROLLO DE SOFTWARE, AGENTES DE IA Y AUTOMATIZACIÓN',
     'hero.lead': '4 años construyendo aplicaciones web, agentes autónomos locales de IA, herramientas multimodales y flujos automatizados con Python, TypeScript, React, FastAPI, Supabase y PostgreSQL.',
+    'hero.target': 'Buscando: QA Automation (Cypress / Playwright) · Junior Full-Stack · Automatización con IA · Remoto (UTC-5) · ES / EN',
     'hero.ctaPrimary': 'Ver Proyectos Destacados',
     'hero.ctaResume': 'CV ATS (PDF)',
     'hero.ctaSecondary': 'LinkedIn',
@@ -422,30 +429,43 @@ function renderProjects() {
   const privateRepo = I18N[currentLang]['projects.privateRepo'];
   projectsGrid.innerHTML = filtered
     .map(
-      (p) => `
-        <article class="project-card">
-          <div>
-            <div class="project-head">
-              <span class="module-num">${p.index}</span>
-              <span class="project-stage ${p.stage.cls}">${p.stage[currentLang]}</span>
+      (p) => {
+        const contentHtml = `
+          <div class="project-body">
+            <div>
+              <div class="project-head">
+                <span class="module-num">${p.index}</span>
+                <span class="project-stage ${p.stage.cls}">${p.stage[currentLang]}</span>
+              </div>
+              <h3 class="project-title">${p.name}</h3>
+              <p class="project-desc">${p.desc[currentLang]}</p>
             </div>
-            <h3 class="project-title">${p.name}</h3>
-            <p class="project-desc">${p.desc[currentLang]}</p>
-          </div>
-          <div>
-            <ul class="project-stack">
-              ${p.stack.map((s) => `<li>${s}</li>`).join('')}
-            </ul>
-            <div class="project-footer">
-              <span class="mono muted project-handle">@jmtechquindio</span>
-              <div class="project-links">
-                ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="project-link project-link-live">${viewDemo}</a>` : ''}
-                ${p.isPrivate || !p.url ? `<span class="project-link-muted">${privateRepo}</span>` : `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project-link">${viewRepo}</a>`}
+            <div>
+              <ul class="project-stack">
+                ${p.stack.map((s) => `<li>${s}</li>`).join('')}
+              </ul>
+              <div class="project-footer">
+                <span class="mono muted project-handle">@jmtechquindio</span>
+                <div class="project-links">
+                  ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="project-link project-link-live">${viewDemo}</a>` : ''}
+                  ${p.isPrivate || !p.url ? `<span class="project-link-muted">${privateRepo}</span>` : `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project-link">${viewRepo}</a>`}
+                </div>
               </div>
             </div>
           </div>
-        </article>
-      `
+        `;
+        if (p.image) {
+          return `
+            <article class="project-card project-card-featured">
+              <div class="project-media">
+                <img src="${p.image}" alt="${p.imageAlt[currentLang]}" loading="lazy" />
+              </div>
+              ${contentHtml}
+            </article>
+          `;
+        }
+        return `<article class="project-card">${contentHtml}</article>`;
+      }
     )
     .join('');
 }
